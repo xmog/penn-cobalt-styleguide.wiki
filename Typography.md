@@ -99,3 +99,22 @@ Used for labels on content including length of content, type of content, subhead
 `font-size: 12px;`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 12px;`<br /><br />
+
+### Labels
+
+#### Regular
+![image](https://user-images.githubusercontent.com/164233/98040611-8d00e480-1dee-11eb-8f47-3fe1728c6ab5.png)<br />
+`color: varies`<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 15px;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+#### Small
+![image](https://user-images.githubusercontent.com/164233/98040750-ce918f80-1dee-11eb-878f-591e42564906.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98041148-773fef00-1def-11eb-854f-6bf058b3275a.png)<br />
+`color: #21312A (Outer Space) or #FFFFFF (white)`<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
