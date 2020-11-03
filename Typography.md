@@ -80,3 +80,25 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `font-size: 11px;`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 14px;`<br /><br />
+
+### Metadata
+
+#### Medium
+Used for labels on content including length of content, type of content, subheaders, etc.<br />
+![image](https://user-images.githubusercontent.com/164233/98036423-047f4580-1de8-11eb-9b24-646df10febe8.png)<br />
+`color: #6C7978 (Pewter)`<br />
+`font-family: Karla-Bold;`<br />
+`text-transform: uppercase;`<br />
+`font-size: 12px;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 12px;`<br /><br />
+
+#### Light
+Used for labels on content including length of content, type of content, subheaders, etc.<br />
+![image](https://user-images.githubusercontent.com/164233/98036790-9be49880-1de8-11eb-9ffd-305aa5442ab7.png)<br />
+`color: #ffffff (White)`<br />
+`font-family: Karla-Bold;`<br />
+`text-transform: uppercase;`<br />
+`font-size: 12px;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 12px;`<br /><br />
