@@ -6,7 +6,7 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 ## Typography
 
 ### Headings
-![image](https://user-images.githubusercontent.com/164233/98010956-4d71d280-1dc5-11eb-9e02-031ba2dcaa79.png)<br /><br />
+![image](https://user-images.githubusercontent.com/164233/98010956-4d71d280-1dc5-11eb-9e02-031ba2dcaa79.png)<br /
 **Heading 1**<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: NunitoSans-Bold;`<br />
