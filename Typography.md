@@ -17,7 +17,8 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `line-height: 36px;`<br /><br />
 
 #### Heading 2
-![image](https://user-images.githubusercontent.com/164233/98010956-4d71d280-1dc5-11eb-9e02-031ba2dcaa79.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038722-989edc00-1deb-11eb-9470-e0a00130820d.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038745-a3f20780-1deb-11eb-919d-0e4de79a699f.png)<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 28px;`<br />
@@ -25,7 +26,8 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `line-height: 32px;`<br /><br />
 
 #### Heading 3
-![image](https://user-images.githubusercontent.com/164233/98012953-b3f7f000-1dc7-11eb-95ff-424d3b981cb4.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038778-b2402380-1deb-11eb-8963-bca6083b34f4.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038811-bb30f500-1deb-11eb-8322-45f96e4cea28.png)<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 24px;`<br />
@@ -33,7 +35,8 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `line-height: 28px;`<br /><br />
 
 #### Heading 4
-![image](https://user-images.githubusercontent.com/164233/98013067-e0137100-1dc7-11eb-8181-1c5927dfaad8.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038855-cab03e00-1deb-11eb-9353-506f7c53652c.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038874-d4d23c80-1deb-11eb-8ad9-60e17aae7191.png)<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 18px;`<br />
@@ -41,7 +44,8 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `line-height: 22px;`<br /><br />
 
 #### Heading 5
-![image](https://user-images.githubusercontent.com/164233/98013148-f6b9c800-1dc7-11eb-97b8-fbde96ef69e8.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038907-e1569500-1deb-11eb-95ab-5df135c0ce9c.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98038938-eb789380-1deb-11eb-9aa7-2c3b771d2cf1.png)<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 16px;`<br />
@@ -51,7 +55,8 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 ### Body
 
 #### Regular
-![image](https://user-images.githubusercontent.com/164233/98014396-975cb780-1dc9-11eb-88bb-db51b29ebfa1.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98039010-064b0800-1dec-11eb-8c9b-1ffe192dbf5d.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98039040-12cf6080-1dec-11eb-87a4-cd1771e64612.png)<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 15px;`<br />
@@ -59,7 +64,8 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `line-height: 20px;`<br /><br />
 
 #### Small
-![image](https://user-images.githubusercontent.com/164233/98026295-e65e1900-1dd8-11eb-9297-dc43183d7dab.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98039059-1bc03200-1dec-11eb-8b57-7178d5c5c444.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98039089-25e23080-1dec-11eb-9dd8-531712dd5eca.png)<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 13px;`<br />
@@ -67,7 +73,7 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `line-height: 28px;`<br /><br />
 
 #### Small Medium 
-![image](https://user-images.githubusercontent.com/164233/98027163-3c7f8c00-1dda-11eb-9415-3972add36e70.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98039113-30042f00-1dec-11eb-8e0d-49293fc8536a.png)<br />
 `color: #7F978C`<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 13px;`<br />
@@ -75,7 +81,8 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `line-height: 28px;`<br /><br />
 
 #### Extra Small
-![image](https://user-images.githubusercontent.com/164233/98026632-6e442300-1dd9-11eb-91e9-8770178981b4.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98039148-3db9b480-1dec-11eb-9ef5-241471494299.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98039181-4c07d080-1dec-11eb-9d88-6dbe6ef3a4a6.png)<br />
 `color: #21312A (Outer Space) or #FFFFFF (white)`<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 11px;`<br />
