@@ -25,7 +25,7 @@ Outer Space
 Selective Yellow
 
 ### Secondary Colors
-![image](https://user-images.githubusercontent.com/164233/97914132-63c45380-1d1d-11eb-80d8-46c308f5da3d.png)<br />
+![image](https://user-images.githubusercontent.com/164233/97998918-b010a180-1db8-11eb-9528-b8134abc25ca.png)<br />
 #FFFFFF<br />
 White
 
