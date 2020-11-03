@@ -1,4 +1,4 @@
-### Primary Colors
+### Primary Palette
 ![image](https://user-images.githubusercontent.com/164233/97911916-0e3a7780-1d1a-11eb-8d64-e3a05851abbd.png)<br />
 #3551E1<br />
 Royal Blue
@@ -15,7 +15,7 @@ Outer Space
 #F2B500<br />
 Selective Yellow
 
-### Secondary Colors
+### Secondary Palette
 ![image](https://user-images.githubusercontent.com/164233/97998918-b010a180-1db8-11eb-9528-b8134abc25ca.png)<br />
 #FFFFFF<br />
 White
@@ -40,7 +40,7 @@ Black
 #6C7978<br />
 Pewter
 
-### Feedback Colors
+### Feedback Palette
 ![image](https://user-images.githubusercontent.com/164233/97914302-aab24900-1d1d-11eb-87cd-aeffbdec5c80.png)<br />
 #19C59F<br />
 UI Success
