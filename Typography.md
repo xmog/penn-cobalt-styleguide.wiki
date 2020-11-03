@@ -2,3 +2,11 @@
 Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 * **Nunito Sans**<br />https://fonts.google.com/specimen/Nunito+Sans<br /><img width="400" alt="Screen Shot 2020-11-02 at 2 26 54 PM" src="https://user-images.githubusercontent.com/164233/97910836-4d67c900-1d18-11eb-927e-7504144f0a77.png">
 * **Karla**<br />https://fonts.google.com/specimen/Karla<br /><img width="400" alt="Screen Shot 2020-11-02 at 2 34 11 PM" src="https://user-images.githubusercontent.com/164233/97910939-8011c180-1d18-11eb-9c47-6ef2afddb627.png">
+
+## Typography
+
+### Headings
+![image](https://user-images.githubusercontent.com/164233/98008672-b9067080-1dc2-11eb-9ad6-7443b6b973f8.png)<br />
+H1
+
+
