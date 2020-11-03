@@ -13,7 +13,7 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 30px;`<br />
 `letter-spacing: 0.5px;`<br />
-`line-height: 36px;`<br />
+`line-height: 36px;`<br /><br />
 
 #### Heading 2
 ![image](https://user-images.githubusercontent.com/164233/98010956-4d71d280-1dc5-11eb-9e02-031ba2dcaa79.png)<br />
@@ -21,7 +21,7 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 28px;`<br />
 `letter-spacing: 0.5px;`<br />
-`line-height: 32px;`<br />
+`line-height: 32px;`<br /><br />
 
 #### Heading 3
 ![image](https://user-images.githubusercontent.com/164233/98012953-b3f7f000-1dc7-11eb-95ff-424d3b981cb4.png)<br />
@@ -29,7 +29,7 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 24px;`<br />
 `letter-spacing: 0.5px;`<br />
-`line-height: 28px;`<br />
+`line-height: 28px;`<br /><br />
 
 #### Heading 4
 ![image](https://user-images.githubusercontent.com/164233/98013067-e0137100-1dc7-11eb-8181-1c5927dfaad8.png)<br />
@@ -37,7 +37,7 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 18px;`<br />
 `letter-spacing: 0.5px;`<br />
-`line-height: 22px;`<br />
+`line-height: 22px;`<br /><br />
 
 #### Heading 5
 ![image](https://user-images.githubusercontent.com/164233/98013148-f6b9c800-1dc7-11eb-97b8-fbde96ef69e8.png)<br />
@@ -45,5 +45,5 @@ Cobalt uses two brand fonts, both free to download/use from Google Fonts:
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 16px;`<br />
 `letter-spacing: 0.5px;`<br />
-`line-height: 20px;`<br />
+`line-height: 20px;`<br /><br />
 
