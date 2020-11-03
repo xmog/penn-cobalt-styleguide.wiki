@@ -1,4 +1,3 @@
-## Colors
 ### Primary Colors
 ![image](https://user-images.githubusercontent.com/164233/97911916-0e3a7780-1d1a-11eb-8d64-e3a05851abbd.png)<br />
 #3551E1<br />
