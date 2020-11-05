@@ -1,4 +1,4 @@
-# Welcome to the penn-cobalt-styleguide wiki!
+# Penn Cobalt Brand and Style Guidelines!
 
 ## Brand
 [Typography](https://github.com/xmog/penn-cobalt-styleguide/wiki/Typography)<br />
