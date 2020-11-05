@@ -40,11 +40,28 @@ Black
 #6C7978<br />
 Pewter
 
-### Feedback Palette
+### UI Palette
 ![image](https://user-images.githubusercontent.com/164233/97914302-aab24900-1d1d-11eb-87cd-aeffbdec5c80.png)<br />
 #19C59F<br />
-UI Success
+ui-success
 
 ![image](https://user-images.githubusercontent.com/164233/97914438-e2b98c00-1d1d-11eb-938e-84069dddb9ce.png)<br />
 #EF574B<br />
-UI Error
+ui-error
+
+![image](https://user-images.githubusercontent.com/164233/98293353-27426300-1f7c-11eb-8c7a-9bc445116e89.png)<br />
+#3551E1 (Royal Blue)<br />
+ui-info
+
+![image](https://user-images.githubusercontent.com/164233/98293391-3a553300-1f7c-11eb-8a27-aac4caba8d1f.png)<br />
+#F2B500 (Selective Yellow)<br />
+ui-warning
+
+![image](https://user-images.githubusercontent.com/164233/98293465-5bb61f00-1f7c-11eb-8ced-b40525f003bf.png)<br />
+#E9ECEF<br />
+ui-button :disabled
+
+![image](https://user-images.githubusercontent.com/164233/98293555-8902cd00-1f7c-11eb-8fc6-5abe3005f88a.png)<br />
+#21312A (Outer Space at 70% Opacity)<br />
+ui-screen-overlay
+
