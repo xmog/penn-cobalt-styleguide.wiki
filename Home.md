@@ -4,6 +4,6 @@
 ## About
 The Penn Cobalt design system was built and is maintained in [Sketch](https://www.sketch.com/). We are using [Abstract](https://www.abstract.com/) for sharing and version control. If you need access to this repo, please contact us at [product@xmog.com](mailto:product@xmog.com).
 
-## Branding
-[Typography](https://github.com/xmog/penn-cobalt-styleguide/wiki/Typography)<br />
-[Color](https://github.com/xmog/penn-cobalt-styleguide/wiki/Color)
+## Branding and Style
+[Color](https://github.com/xmog/penn-cobalt-styleguide/wiki/Color)<br />
+[Typography](https://github.com/xmog/penn-cobalt-styleguide/wiki/Typography)
