@@ -158,3 +158,12 @@ Used for labels on content including length of content, type of content, subhead
 `font-size: 15px;`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br /><br />
+
+### Small
+![image](https://user-images.githubusercontent.com/164233/98284504-37a01100-1f6f-11eb-965e-5bcaed802cb6.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98284566-4dadd180-1f6f-11eb-85d2-1ca8feafa065.png)<br />
+`color: #3551E1 (Royal Blue) or #ADB5BD or #FFFFFF (white)`<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
