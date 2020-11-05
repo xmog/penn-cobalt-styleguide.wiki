@@ -129,3 +129,21 @@ Used for labels on content including length of content, type of content, subhead
 `font-size: 20px;`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 24px;`<br /><br />
+
+### Small
+![image](https://user-images.githubusercontent.com/164233/98261184-2ac0f480-1f52-11eb-9925-079d899dcbe2.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98261253-43c9a580-1f52-11eb-852c-85701b1ce100.png)<br />
+`color: #3551E1 (Royal Blue) or #ADB5BD or #FFFFFF (white)`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 22px;`<br /><br />
+
+### Tiny
+![image](https://user-images.githubusercontent.com/164233/98261334-580da280-1f52-11eb-89da-5e6e47e7bb32.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98261455-7e334280-1f52-11eb-8fbf-066be33c97ed.png)<br />
+`color: #3551E1 (Royal Blue) or #ADB5BD or #FFFFFF (white)`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 16px;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 22px;`<br /><br />
