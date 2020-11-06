@@ -13,7 +13,9 @@
 `text-align: center;`<br />
 `line-height: 22px;`<br />
 
-### Secondary
+## Secondary
+
+### Regular
 ![image](https://user-images.githubusercontent.com/164233/98402119-bca12e00-2034-11eb-92c9-adefc7f03df9.png)<br />
 `height: 44px;`<br />
 `width: auto;`<br />
