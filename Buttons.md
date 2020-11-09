@@ -43,9 +43,26 @@
 `text-align: center;`<br />
 `line-height: 22px;`<br />
 
-### Small with Icon
+### Small with Icon Left
 
-![image](https://user-images.githubusercontent.com/164233/98574074-7989c980-2285-11eb-9e51-184ba1474e2b.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98582764-65e46000-2291-11eb-9ffe-18cb116b74eb.png)<br />
+`height: 44px;`<br />
+`width: auto;`<br />
+`background: #3551E1 (Royal Blue);`<br />
+`border-radius: 22px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
+`icon height: 28px`<br />
+`icon width: 28px`<br />
+`icon color: #FFFFFF (white)`<br />
+
+### Small with Icon Right
+
+![image](https://user-images.githubusercontent.com/164233/98582810-7563a900-2291-11eb-8e9e-2fb8c20f3cce.png)<br />
 `height: 44px;`<br />
 `width: auto;`<br />
 `background: #3551E1 (Royal Blue);`<br />
