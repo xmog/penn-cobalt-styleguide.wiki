@@ -74,6 +74,23 @@
 `text-align: center;`<br />
 `line-height: 22px;`<br />
 
+### Tiny with Icon
+
+![image](https://user-images.githubusercontent.com/164233/98574298-beadfb80-2285-11eb-97e4-18a57bf6ab38.png)<br />
+`height: 40px;`<br />
+`width: auto;`<br />
+`background: #3551E1 (Royal Blue);`<br />
+`border-radius: 20px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 16px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
+`icon height: 22px`<br />
+`icon width: 22px`<br />
+`icon color: #FFFFFF (white)`<br />
+
 ## Secondary
 
 ### Regular
