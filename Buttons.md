@@ -1,17 +1,45 @@
 ## Primary
 
 ### Regular
-![image](https://user-images.githubusercontent.com/164233/98408086-a1d3b700-203e-11eb-8a8d-5f048fb8d027.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98570271-42191e00-2281-11eb-9bd7-8cdd41429ddb.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
 `background: #3551E1 (Royal Blue);`<br />
-`border-radius: 37px;`<br />
+`border-radius: 27px;`<br />
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 20px;`<br />
 `color: #FFFFFF (white);`<br />
 `letter-spacing: 0.5px;`<br />
 `text-align: center;`<br />
 `line-height: 24px;`<br />
+
+### Small
+
+![image](https://user-images.githubusercontent.com/164233/98570317-51986700-2281-11eb-9b7c-33e2c3af2c9d.png)<br />
+`height: 44px;`<br />
+`width: auto;`<br />
+`background: #3551E1 (Royal Blue);`<br />
+`border-radius: 22px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
+
+### Tiny
+
+![image](https://user-images.githubusercontent.com/164233/98570898-ec914100-2281-11eb-9817-c90ff69a899a.png)<br />
+`height: 40px;`<br />
+`width: auto;`<br />
+`background: #3551E1 (Royal Blue);`<br />
+`border-radius: 20px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 16px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
 
 ## Secondary
 
