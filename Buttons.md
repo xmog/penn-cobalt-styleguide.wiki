@@ -13,6 +13,22 @@
 `text-align: center;`<br />
 `line-height: 24px;`<br />
 
+### Regular with Icon
+![image](https://user-images.githubusercontent.com/164233/98571023-15193b00-2282-11eb-8984-18bbde6e1f50.png)<br />
+`height: 54px;`<br />
+`width: auto;`<br />
+`background: #3551E1 (Royal Blue);`<br />
+`border-radius: 27px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 20px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 24px`<br />
+`icon height: 30px`<br />
+`icon width: 30px`<br />
+`icon color: #FFFFFF (white)`<br />
+
 ### Small
 
 ![image](https://user-images.githubusercontent.com/164233/98570317-51986700-2281-11eb-9b7c-33e2c3af2c9d.png)<br />
