@@ -300,9 +300,9 @@
 `icon height: 30px`<br />
 `icon width: 30px`<br />
 
-### Text Only / Regular / Unselected
+### Form / Text Only / Regular / Unselected
 
-![image](https://user-images.githubusercontent.com/164233/98970128-9587a800-24dd-11eb-9106-a827395ec4e6.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98970469-f911d580-24dd-11eb-95af-4272dccf2ac1.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
 `background: #ffffff (white);`<br />
@@ -314,9 +314,9 @@
 `text-align: center;`<br />
 `line-height: 22px;`<br />
 
-### Text Only / Regular / Selected
+### Form / Text Only / Regular / Selected
 
-![image](https://user-images.githubusercontent.com/164233/98970327-cc5dbe00-24dd-11eb-9344-338aef649f95.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98970513-04650100-24de-11eb-8e04-4c8c07080e09.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
 `background: #ffffff (white);`<br />
