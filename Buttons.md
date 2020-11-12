@@ -217,3 +217,19 @@
 `icon height: 22px`<br />
 `icon width: 22px`<br />
 `icon color: #3551E1 (Royal Blue)`<br />
+
+## Highlighted Buttons
+
+### Small
+
+![image](https://user-images.githubusercontent.com/164233/98962188-6456aa00-24d4-11eb-96fd-4787593ed74c.png)<br />
+`height: 44px;`<br />
+`width: auto;`<br />
+`background: #19C59F (ui-success);`<br />
+`border-radius: 22px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
