@@ -255,6 +255,38 @@
 ### Checkbox Regular / Checked
 
 ![image](https://user-images.githubusercontent.com/164233/98965324-e8f6f780-24d7-11eb-8982-ae8247f13ae5.png)<br />
+`height: 46px;`<br />
+`width: auto;`<br />
+`background: #EBA366 (Jaffa Muted);`<br />
+`border-radius: 23px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 16px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 20px;`<br />
+`icon height: 30px`<br />
+`icon width: 30px`<br />
+
+### Checkbox Small / Unchecked
+
+![image](https://user-images.githubusercontent.com/164233/98969711-20b46e00-24dd-11eb-9acb-39bbddedf8a5.png)<br />
+`height: 54px;`<br />
+`width: auto;`<br />
+`background: #ffffff (white);`<br />
+`border-radius: 27px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 16px;`<br />
+`color: #3551E1 (Royal Blue);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 20px;`<br />
+`icon height: 30px`<br />
+`icon width: 30px`<br />
+
+### Checkbox Small / Checked
+
+![image](https://user-images.githubusercontent.com/164233/98965324-e8f6f780-24d7-11eb-8982-ae8247f13ae5.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
 `background: #EBA366 (Jaffa Muted);`<br />
