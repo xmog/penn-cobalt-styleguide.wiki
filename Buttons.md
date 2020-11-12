@@ -152,3 +152,37 @@
 `letter-spacing: 0.5px;`<br />
 `text-align: center;`<br />
 `line-height: 22px;`<br />
+
+### Small with Icon Left
+
+![image](https://user-images.githubusercontent.com/164233/98955479-ec38b600-24cc-11eb-8d90-4d1efe78b1ed.png)<br />
+`height: 44px;`<br />
+`width: auto;`<br />
+`border: 1px solid #3551E1 (Royal Blue);`<br />
+`border-radius: 22px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`color: #3551E1 (Royal Blue);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
+`icon height: 28px`<br />
+`icon width: 28px`<br />
+`icon color: #3551E1 (Royal Blue)`<br />
+
+### Small with Icon Right
+
+![image](https://user-images.githubusercontent.com/164233/98961284-65d3a280-24d3-11eb-9e40-9f6cbfcbfebc.png)<br />
+`height: 44px;`<br />
+`width: auto;`<br />
+`border: 1px solid #3551E1 (Royal Blue);`<br />
+`border-radius: 22px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`color: #3551E1 (Royal Blue);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
+`icon height: 28px`<br />
+`icon width: 28px`<br />
+`icon color: #3551E1 (Royal Blue)`<br />
