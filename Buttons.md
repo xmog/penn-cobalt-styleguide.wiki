@@ -91,7 +91,7 @@
 `text-align: center;`<br />
 `line-height: 22px;`<br />
 
-### Tiny with Icon
+### Tiny with Icon Right
 
 ![image](https://user-images.githubusercontent.com/164233/98574298-beadfb80-2285-11eb-97e4-18a57bf6ab38.png)<br />
 `height: 40px;`<br />
@@ -201,7 +201,7 @@
 `text-align: center;`<br />
 `line-height: 22px;`<br />
 
-### Tiny with Icon
+### Tiny with Icon Right
 
 ![image](https://user-images.githubusercontent.com/164233/98961665-d2e73800-24d3-11eb-8cea-b2855007fe90.png)<br />
 `height: 40px;`<br />
