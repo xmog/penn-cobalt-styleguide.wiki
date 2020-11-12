@@ -172,7 +172,7 @@
 
 ### Small with Icon Right
 
-![image](https://user-images.githubusercontent.com/164233/98961406-8865bb80-24d3-11eb-89c7-493ed019020c.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98961465-94ea1400-24d3-11eb-9232-6a18a6b9b5c4.png)<br />
 `height: 44px;`<br />
 `width: auto;`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br />
