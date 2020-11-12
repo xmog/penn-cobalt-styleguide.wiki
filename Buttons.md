@@ -13,7 +13,7 @@
 `text-align: center;`<br />
 `line-height: 24px;`<br />
 
-### Regular with Icon
+### Regular with Icon Left
 ![image](https://user-images.githubusercontent.com/164233/98571023-15193b00-2282-11eb-8984-18bbde6e1f50.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
@@ -115,7 +115,7 @@
 `height: 54px;`<br />
 `width: auto;`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br />
-`border-radius: 37px;`<br />
+`border-radius: 27px;`<br />
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 20px;`<br />
 `color: #3551E1 (Royal Blue);`<br />
@@ -123,12 +123,12 @@
 `text-align: center;`<br />
 `line-height: 24px;`<br />
 
-### Regular with Icon
+### Regular with Icon Left
 ![image](https://user-images.githubusercontent.com/164233/98955351-c8757000-24cc-11eb-8c6f-2749f048c144.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br />
-`border-radius: 37px;`<br />
+`border-radius: 27px;`<br />
 `font-family: NunitoSans-Bold;`<br />
 `font-size: 20px;`<br />
 `color: #3551E1 (Royal Blue);`<br />
@@ -233,3 +233,37 @@
 `letter-spacing: 0.5px;`<br />
 `text-align: center;`<br />
 `line-height: 22px;`<br />
+
+## Form Buttons
+
+### Checkbox Regular / Unchecked
+
+![image](https://user-images.githubusercontent.com/164233/98964980-7554ea80-24d7-11eb-8d5b-8e8e625da538.png)<br />
+`height: 54px;`<br />
+`width: auto;`<br />
+`background: #ffffff (white);`<br />
+`border-radius: 27px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`color: #3551E1 (Royal Blue);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
+`icon height: 30px`<br />
+`icon width: 30px`<br />
+
+### Checkbox Regular / Checked
+
+![image](https://user-images.githubusercontent.com/164233/98965324-e8f6f780-24d7-11eb-8982-ae8247f13ae5.png)<br />
+`height: 54px;`<br />
+`width: auto;`<br />
+`background: #EBA366 (Jaffa Muted);`<br />
+`border-radius: 27px;`<br />
+`font-family: NunitoSans-Bold;`<br />
+`font-size: 18px;`<br />
+`color: #FFFFFF (white);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 22px;`<br />
+`icon height: 30px`<br />
+`icon width: 30px`<br />
