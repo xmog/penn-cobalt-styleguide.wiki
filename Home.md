@@ -11,3 +11,4 @@ The Penn Cobalt design system was built and is maintained in [Sketch](https://ww
 
 ## Components
 [Buttons](https://github.com/xmog/penn-cobalt-styleguide/wiki/Buttons)
+[Forms](https://github.com/xmog/penn-cobalt-styleguide/wiki/Forms)
