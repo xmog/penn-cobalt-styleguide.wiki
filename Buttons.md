@@ -270,7 +270,7 @@
 
 ### Checkbox Small / Unchecked
 
-![image](https://user-images.githubusercontent.com/164233/98969711-20b46e00-24dd-11eb-9acb-39bbddedf8a5.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98969839-40e42d00-24dd-11eb-91ec-818f18eba8f2.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
 `background: #ffffff (white);`<br />
@@ -286,7 +286,7 @@
 
 ### Checkbox Small / Checked
 
-![image](https://user-images.githubusercontent.com/164233/98965324-e8f6f780-24d7-11eb-8982-ae8247f13ae5.png)<br />
+![image](https://user-images.githubusercontent.com/164233/98969780-34f86b00-24dd-11eb-998d-710760d2033f.png)<br />
 `height: 54px;`<br />
 `width: auto;`<br />
 `background: #EBA366 (Jaffa Muted);`<br />
