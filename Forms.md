@@ -15,4 +15,17 @@
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br />
 
-### 
+### Active
+![image](https://user-images.githubusercontent.com/164233/100243963-6ec96880-2f04-11eb-91d2-eade15e4d621.png)
+
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #3551E1 (Royal Blue);`<br /><br />
+
+**label**<br />
+font-family: Karla-Bold;<br />
+font-size: 13px;<br />
+color: #3551E1; (Royal Blue)<br />
+letter-spacing: 0.5px;<br />
+line-height: 18px;<br />
