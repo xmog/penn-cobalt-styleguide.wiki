@@ -1,7 +1,7 @@
 ## Text Inputs
 
 ### Enabled
-![image](https://user-images.githubusercontent.com/164233/100240804-fd3beb00-2f00-11eb-9577-12cbbc869d2b.png)
+![image](https://user-images.githubusercontent.com/164233/100240804-fd3beb00-2f00-11eb-9577-12cbbc869d2b.png)<br />
 **input**<br />
 `height: 56px;`<br />
 `background: #FFFFFF (White);`<br />
@@ -14,7 +14,7 @@
 `line-height: 20px;`<br />
 
 ### Active
-![image](https://user-images.githubusercontent.com/164233/100243963-6ec96880-2f04-11eb-91d2-eade15e4d621.png)
+![image](https://user-images.githubusercontent.com/164233/100243963-6ec96880-2f04-11eb-91d2-eade15e4d621.png)<br />
 **input**<br />
 `height: 56px;`<br />
 `background: #FFFFFF (White);`<br />
@@ -25,3 +25,28 @@ font-size: 13px;<br />
 color: #3551E1; (Royal Blue)<br />
 letter-spacing: 0.5px;<br />
 line-height: 18px;<br />
+**text**<br />
+font-family: Karla-Regular;<br />
+font-size: 15px;<br />
+color: #21312A;<br />
+letter-spacing: 0.5px;<br />
+line-height: 20px;<br />
+
+### Disabled
+![image](https://user-images.githubusercontent.com/164233/100244709-42fab280-2f05-11eb-8bfd-93009c0c2fa4.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #F8EFEA; (Fantasy)`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+font-family: Karla-Bold;<br />
+font-size: 13px;<br />
+color: #697978;<br />
+letter-spacing: 0.5px;<br />
+line-height: 18px;<br /><br />
+**text**<br />
+font-family: Karla-Regular;<br />
+font-size: 15px;<br />
+color: #697978;<br />
+letter-spacing: 0.5px;<br />
+line-height: 20px;<br />
