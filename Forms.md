@@ -2,12 +2,10 @@
 
 ### Enabled
 ![image](https://user-images.githubusercontent.com/164233/100240804-fd3beb00-2f00-11eb-9577-12cbbc869d2b.png)
-
 **input**<br />
 `height: 56px;`<br />
 `background: #FFFFFF (White);`<br />
 `border: 1px solid #E9DED6 (Pearl);`<br /><br />
-
 **label**<br />
 `font-family: Karla-Bold;`<br />
 `font-size: 15px;`<br />
@@ -17,12 +15,10 @@
 
 ### Active
 ![image](https://user-images.githubusercontent.com/164233/100243963-6ec96880-2f04-11eb-91d2-eade15e4d621.png)
-
 **input**<br />
 `height: 56px;`<br />
 `background: #FFFFFF (White);`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br /><br />
-
 **label**<br />
 font-family: Karla-Bold;<br />
 font-size: 13px;<br />
