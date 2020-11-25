@@ -1,6 +1,6 @@
 ## Text Inputs
 
-### Active
+### Enabled
 ![image](https://user-images.githubusercontent.com/164233/100240804-fd3beb00-2f00-11eb-9577-12cbbc869d2b.png)
 
 **input**<br />
