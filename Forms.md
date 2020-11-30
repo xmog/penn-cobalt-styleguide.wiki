@@ -381,6 +381,12 @@
 `color: #697978;`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 18px;`<br /><br />
+**text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
 **tag**<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 15px;`<br />
@@ -392,3 +398,14 @@
 `icon color: #6C7978 (Pewter);`<br /><br />
 **search icon**<br />
 `icon color: #21312A (Outer Space);`<br /><br />
+**dropdown**<br />
+`background: #FFFFFF; (White)`<br />
+`highlight: #F8F6F5;`<br /><br />
+**dropdown text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+**dropdown text matching**<br />
+`font-family: Karla-Bold;`<br />
