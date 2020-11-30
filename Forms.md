@@ -131,4 +131,100 @@ asterisk: #EF574B; (UI error)<br /><br />
 `font-size: 13px;`<br />
 `color: #21312A; (Outer Space)`<br />
 `letter-spacing: 0.5px;`<br />
-`line-height: 18px;`<br />
+`line-height: 18px;`<br /><br />
+
+
+## Password Inputs
+
+### Active / Weak
+![image](https://user-images.githubusercontent.com/164233/100627137-a1a0a180-32f4-11eb-9f12-d95a4fdb8178.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #3551E1 (Royal Blue);`<br /><br />
+**label**<br />
+font-family: Karla-Bold;<br />
+font-size: 13px;<br />
+color: #3551E1; (Royal Blue)<br />
+letter-spacing: 0.5px;<br />
+line-height: 18px;<br /><br />
+**text**<br />
+font-family: Karla-Regular;<br />
+font-size: 15px;<br />
+color: #21312A;<br />
+letter-spacing: 0.5px;<br />
+line-height: 20px;<br /><br />
+**password helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #697978; (Pewter)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+**helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 13px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+
+### Active / Average
+![image](https://user-images.githubusercontent.com/164233/100627194-b4b37180-32f4-11eb-945c-7d0d5d374e5e.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #3551E1 (Royal Blue);`<br /><br />
+**label**<br />
+font-family: Karla-Bold;<br />
+font-size: 13px;<br />
+color: #3551E1; (Royal Blue)<br />
+letter-spacing: 0.5px;<br />
+line-height: 18px;<br /><br />
+**text**<br />
+font-family: Karla-Regular;<br />
+font-size: 15px;<br />
+color: #21312A;<br />
+letter-spacing: 0.5px;<br />
+line-height: 20px;<br /><br />
+**password helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #697978; (Pewter)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+**helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 13px;`<br />
+`color: #19C59F; (UI Success)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+
+### Active / Strong
+![image](https://user-images.githubusercontent.com/164233/100627286-d3196d00-32f4-11eb-8ce0-6a6577735ad8.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #3551E1 (Royal Blue);`<br /><br />
+**label**<br />
+font-family: Karla-Bold;<br />
+font-size: 13px;<br />
+color: #3551E1; (Royal Blue)<br />
+letter-spacing: 0.5px;<br />
+line-height: 18px;<br /><br />
+**text**<br />
+font-family: Karla-Regular;<br />
+font-size: 15px;<br />
+color: #21312A;<br />
+letter-spacing: 0.5px;<br />
+line-height: 20px;<br /><br />
+**password helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #697978; (Pewter)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+**helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 13px;`<br />
+`color: #19C59F; (UI Success)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
