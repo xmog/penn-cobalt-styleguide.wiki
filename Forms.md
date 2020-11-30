@@ -22,17 +22,17 @@
 `background: #FFFFFF (White);`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br /><br />
 **label**<br />
-font-family: Karla-Bold;<br />
-font-size: 13px;<br />
-color: #3551E1; (Royal Blue)<br />
-letter-spacing: 0.5px;<br />
-line-height: 18px;<br /><br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #3551E1; (Royal Blue)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
 **text**<br />
-font-family: Karla-Regular;<br />
-font-size: 15px;<br />
-color: #21312A;<br />
-letter-spacing: 0.5px;<br />
-line-height: 20px;<br /><br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
 
 
 ### Disabled
@@ -42,17 +42,17 @@ line-height: 20px;<br /><br />
 `background: #F8EFEA; (Fantasy)`<br />
 `border: 1px solid #E9DED6 (Pearl);`<br /><br />
 **label**<br />
-font-family: Karla-Bold;<br />
-font-size: 13px;<br />
-color: #697978;<br />
-letter-spacing: 0.5px;<br />
-line-height: 18px;<br /><br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #697978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
 **text**<br />
-font-family: Karla-Regular;<br />
-font-size: 15px;<br />
-color: #697978;<br />
-letter-spacing: 0.5px;<br />
-line-height: 20px;<br /><br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #697978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
 
 
 ### Enabled & Required
@@ -67,7 +67,7 @@ line-height: 20px;<br /><br />
 `color: #6C7978;`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br />
-asterisk: #EF574B; (UI error)<br /><br />
+`asterisk: #EF574B; (UI error)`<br /><br />
 
 
 ### Active with Error
@@ -143,17 +143,17 @@ asterisk: #EF574B; (UI error)<br /><br />
 `background: #FFFFFF (White);`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br /><br />
 **label**<br />
-font-family: Karla-Bold;<br />
-font-size: 13px;<br />
-color: #3551E1; (Royal Blue)<br />
-letter-spacing: 0.5px;<br />
-line-height: 18px;<br /><br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #3551E1; (Royal Blue)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
 **text**<br />
-font-family: Karla-Regular;<br />
-font-size: 15px;<br />
-color: #21312A;<br />
-letter-spacing: 0.5px;<br />
-line-height: 20px;<br /><br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
 **password helper text**<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 15px;`<br />
@@ -174,17 +174,17 @@ line-height: 20px;<br /><br />
 `background: #FFFFFF (White);`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br /><br />
 **label**<br />
-font-family: Karla-Bold;<br />
-font-size: 13px;<br />
-color: #3551E1; (Royal Blue)<br />
-letter-spacing: 0.5px;<br />
-line-height: 18px;<br /><br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px`<br />
+`color: #3551E1; (Royal Blue)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
 **text**<br />
-font-family: Karla-Regular;<br />
-font-size: 15px;<br />
-color: #21312A;<br />
-letter-spacing: 0.5px;<br />
-line-height: 20px;<br /><br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
 **password helper text**<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 15px;`<br />
@@ -205,17 +205,17 @@ line-height: 20px;<br /><br />
 `background: #FFFFFF (White);`<br />
 `border: 1px solid #3551E1 (Royal Blue);`<br /><br />
 **label**<br />
-font-family: Karla-Bold;<br />
-font-size: 13px;<br />
-color: #3551E1; (Royal Blue)<br />
-letter-spacing: 0.5px;<br />
-line-height: 18px;<br /><br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #3551E1; (Royal Blue)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
 **text**<br />
-font-family: Karla-Regular;<br />
-font-size: 15px;<br />
-color: #21312A;<br />
-letter-spacing: 0.5px;<br />
-line-height: 20px;<br /><br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
 **password helper text**<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 15px;`<br />
