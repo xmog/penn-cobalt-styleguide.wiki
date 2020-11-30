@@ -107,3 +107,27 @@ asterisk: #EF574B; (UI error)<br /><br />
 `color: #21312A; (Outer Space)`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br /><br />
+
+### With Helper Text
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 15px;`<br />
+`color: #6C7978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+**helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 13px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+**character count text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 13px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br />
