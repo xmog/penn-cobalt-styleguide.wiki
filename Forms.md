@@ -109,6 +109,7 @@ asterisk: #EF574B; (UI error)<br /><br />
 `line-height: 20px;`<br /><br />
 
 ### With Helper Text
+![image](https://user-images.githubusercontent.com/164233/100622030-60a58e80-32ee-11eb-8ab0-459811c17335.png)<br />
 **input**<br />
 `height: 56px;`<br />
 `background: #FFFFFF (White);`<br />
