@@ -342,3 +342,53 @@
 `color: #21312A; (Outer Space)`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 18px;`<br /><br />
+
+## Tag Inputs
+
+###Enabled & Completed
+![image](https://user-images.githubusercontent.com/164233/100629721-9e5ae500-32f7-11eb-8517-c3892d1ce928.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #697978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+**tag**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #E2E4E4;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br />
+`border: 1px solid #6C7978;`<br />
+`border-radius: 13.5px;`<br />
+`icon color: #6C7978 (Pewter);`<br /><br />
+**search icon**<br />
+`icon color: #21312A (Outer Space);`<br /><br />
+
+###Active & Completed
+![image](https://user-images.githubusercontent.com/164233/100630551-b1ba8000-32f8-11eb-94c7-98df3949a29c.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #697978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+**tag**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #E2E4E4;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br />
+`border: 1px solid #6C7978;`<br />
+`border-radius: 13.5px;`<br />
+`icon color: #6C7978 (Pewter);`<br /><br />
+**search icon**<br />
+`icon color: #21312A (Outer Space);`<br /><br />
