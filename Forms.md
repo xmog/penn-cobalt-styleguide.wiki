@@ -345,7 +345,7 @@
 
 ## Tag Inputs
 
-###Enabled & Completed
+### Enabled & Completed
 ![image](https://user-images.githubusercontent.com/164233/100629721-9e5ae500-32f7-11eb-8517-c3892d1ce928.png)<br />
 **input**<br />
 `height: 56px;`<br />
@@ -369,7 +369,7 @@
 **search icon**<br />
 `icon color: #21312A (Outer Space);`<br /><br />
 
-###Active & Completed
+### Active & Completed
 ![image](https://user-images.githubusercontent.com/164233/100630551-b1ba8000-32f8-11eb-94c7-98df3949a29c.png)<br />
 **input**<br />
 `height: 56px;`<br />
