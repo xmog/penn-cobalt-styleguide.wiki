@@ -228,3 +228,117 @@
 `color: #19C59F; (UI Success)`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 18px;`<br /><br />
+
+## Dropdowns
+
+### Enabled
+![image](https://user-images.githubusercontent.com/164233/100628683-7a4ad400-32f6-11eb-8e72-440ff9a3c9ee.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 15px;`<br />
+`color: #6C7978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+
+### Active
+![image](https://user-images.githubusercontent.com/164233/100628706-80d94b80-32f6-11eb-8a2b-640e5c5d8e4c.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #3551E1 (Royal Blue);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #3551E1; (Royal Blue)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+**text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+
+### Disabled
+![image](https://user-images.githubusercontent.com/164233/100628728-8767c300-32f6-11eb-8d16-1e800d96729c.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #F8EFEA; (Fantasy)`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #697978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+**text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #697978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+
+### Enabled & Required
+![image](https://user-images.githubusercontent.com/164233/100628744-8d5da400-32f6-11eb-9738-de766d2acdbb.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF; (White)`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 15px;`<br />
+`color: #6C7978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br />
+`asterisk: #EF574B; (UI error)`<br /><br />
+
+### Active Completed
+![image](https://user-images.githubusercontent.com/164233/100628768-9484b200-32f6-11eb-822a-d4308db05179.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #697978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+**text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+### With Helper Text
+![image](https://user-images.githubusercontent.com/164233/100628811-9f3f4700-32f6-11eb-94e8-46a0bc2df608.png)<br />
+**input**<br />
+`height: 56px;`<br />
+`background: #FFFFFF (White);`<br />
+`border: 1px solid #E9DED6 (Pearl);`<br /><br />
+**label**<br />
+`font-family: Karla-Bold;`<br />
+`font-size: 15px;`<br />
+`color: #6C7978;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+**helper text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 13px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
+**character count text**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 13px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 18px;`<br /><br />
