@@ -414,3 +414,19 @@
 
 ![image](https://user-images.githubusercontent.com/164233/100632413-ca2b9a00-32fa-11eb-9a3f-3b24a34d9450.png)<br /><br />
 
+### Selected
+![image](https://user-images.githubusercontent.com/164233/100751819-d163ae00-33b5-11eb-8db0-fd14c22961a0.png)<br />
+**outline**
+`height: 20px;`<br />
+`width: 20px;`<br />
+`border: 2px solid #EE8C4E; (Jaffa)`<br /><br />
+**selection**<br />
+`height: 10px;`<br />
+`width: 10px;`<br />
+`background-color: #EE8C4E; (Jaffa)`<br /><br />
+**label**<br />
+font-family: Karla-Regular;<br />
+font-size: 15px;<br />
+color: #21312A;<br />
+letter-spacing: 0.5px;<br />
+line-height: 20px;<br /><br />
