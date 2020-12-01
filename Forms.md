@@ -415,7 +415,7 @@
 ![image](https://user-images.githubusercontent.com/164233/100632413-ca2b9a00-32fa-11eb-9a3f-3b24a34d9450.png)<br /><br />
 
 ### Selected
-![image](https://user-images.githubusercontent.com/164233/100751819-d163ae00-33b5-11eb-8db0-fd14c22961a0.png)<br />
+![image](https://user-images.githubusercontent.com/164233/100752909-2522c700-33b7-11eb-8dcb-fbae06b2108d.png)<br />
 **outline**<br />
 `height: 20px;`<br />
 `width: 20px;`<br />
@@ -432,7 +432,7 @@
 `line-height: 20px;`<br /><br />
 
 ### Unselected
-![image](https://user-images.githubusercontent.com/164233/100752783-fad10980-33b6-11eb-97e8-b731b1c5c0c5.png)<br />
+![image](https://user-images.githubusercontent.com/164233/100752876-19370500-33b7-11eb-81e5-f571cac74be7.png)<br />
 **outline**<br />
 `height: 20px;`<br />
 `width: 20px;`<br />
