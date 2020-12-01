@@ -493,3 +493,28 @@
 `color: #21312A; (Outer Space)`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br /><br />
+
+## Pill Options
+
+### Option 1
+![image](https://user-images.githubusercontent.com/164233/100756111-e55dde80-33ba-11eb-9902-66c9b90584df.png)<br />
+`height: 48px;`<br />
+`width: auto;`<br />
+`border-radius: 24px;`<br />
+`border: 1px solid #EE8C4E; (Jaffa)`<br /><br />
+**highlight**<br />
+`background-color: #EE8C4E; (Jaffa)`<br /><br />
+**label**<br />
+font-family: Karla-Bold;<br />
+font-size: 13px;<br />
+color: #21312A;<br />
+letter-spacing: 0.5px;<br />
+text-align: center;<br />
+line-height: 18px;<br /><br />
+**hightlight label**<br />
+font-family: Karla-Bold;<br />
+font-size: 13px;<br />
+color: #FFFFFF (White);<br />
+letter-spacing: 0.5px;<br />
+text-align: center;<br />
+line-height: 18px;<br /><br />
