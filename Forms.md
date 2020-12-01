@@ -505,16 +505,16 @@
 **highlight**<br />
 `background-color: #EE8C4E; (Jaffa)`<br /><br />
 **label**<br />
-font-family: Karla-Bold;<br />
-font-size: 13px;<br />
-color: #21312A;<br />
-letter-spacing: 0.5px;<br />
-text-align: center;<br />
-line-height: 18px;<br /><br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #21312A;`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 18px;`<br /><br />
 **hightlight label**<br />
-font-family: Karla-Bold;<br />
-font-size: 13px;<br />
-color: #FFFFFF (White);<br />
-letter-spacing: 0.5px;<br />
-text-align: center;<br />
-line-height: 18px;<br /><br />
+`font-family: Karla-Bold;`<br />
+`font-size: 13px;`<br />
+`color: #FFFFFF (White);`<br />
+`letter-spacing: 0.5px;`<br />
+`text-align: center;`<br />
+`line-height: 18px;`<br /><br />
