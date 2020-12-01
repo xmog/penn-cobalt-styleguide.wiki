@@ -425,8 +425,8 @@
 `width: 10px;`<br />
 `background-color: #EE8C4E; (Jaffa)`<br /><br />
 **label**<br />
-font-family: Karla-Regular;<br />
-font-size: 15px;<br />
-color: #21312A;<br />
-letter-spacing: 0.5px;<br />
-line-height: 20px;<br /><br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A;`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
