@@ -416,7 +416,7 @@
 
 ### Selected
 ![image](https://user-images.githubusercontent.com/164233/100751819-d163ae00-33b5-11eb-8db0-fd14c22961a0.png)<br />
-**outline**
+**outline**<br />
 `height: 20px;`<br />
 `width: 20px;`<br />
 `border: 2px solid #EE8C4E; (Jaffa)`<br /><br />
@@ -427,6 +427,19 @@
 **label**<br />
 `font-family: Karla-Regular;`<br />
 `font-size: 15px;`<br />
-`color: #21312A;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+### Unselected
+![image](https://user-images.githubusercontent.com/164233/100752783-fad10980-33b6-11eb-97e8-b731b1c5c0c5.png)<br />
+**outline**<br />
+`height: 20px;`<br />
+`width: 20px;`<br />
+`border: 2px solid #EE8C4E; (Jaffa)`<br /><br />
+**label**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A; (Outer Space)`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br /><br />
