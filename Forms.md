@@ -494,10 +494,9 @@
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br /><br />
 
-## Pill Options
+## Segmented Button
 
-### Option 1
-![image](https://user-images.githubusercontent.com/164233/100756111-e55dde80-33ba-11eb-9902-66c9b90584df.png)<br />
+![image](https://user-images.githubusercontent.com/164233/100763643-70db6d80-33c3-11eb-86e0-7698c8cc4767.png)<br />
 `height: 48px;`<br />
 `width: auto;`<br />
 `border-radius: 24px;`<br />
