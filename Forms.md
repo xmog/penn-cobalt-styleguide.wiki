@@ -443,3 +443,53 @@
 `color: #21312A; (Outer Space)`<br />
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br /><br />
+
+## Checkboxes
+![image](https://user-images.githubusercontent.com/164233/100753846-518b1300-33b8-11eb-9844-3c541129afe2.png)<br /><br />
+
+### Selected
+![image](https://user-images.githubusercontent.com/164233/100754307-eee64700-33b8-11eb-8233-7a4cc6550f47.png)<br />
+**checkbox**<br />
+`height: 24px;`<br />
+`width: 24px;`<br />
+`border: 2px solid #EE8C4E; (Jaffa)`<br /><br />
+**icon**<br />
+`height: 10px;`<br />
+`width: 14px;`<br />
+`color: #EE8C4E; (Jaffa)`<br /><br />
+**label**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+### Unselected
+![image](https://user-images.githubusercontent.com/164233/100755360-18ec3900-33ba-11eb-855c-de557a17273e.png)<br />
+**checkbox**<br />
+`height: 24px;`<br />
+`width: 24px;`<br />
+`border: 2px solid #EE8C4E; (Jaffa)`<br /><br />
+**label**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
+
+### Mixed
+![image](https://user-images.githubusercontent.com/164233/100755429-2a354580-33ba-11eb-8a6b-d659899a1e03.png)<br />
+**checkbox**<br />
+`height: 24px;`<br />
+`width: 24px;`<br />
+`border: 2px solid #EE8C4E; (Jaffa)`<br /><br />
+**icon**<br />
+`height: 2px;`<br />
+`width: 12px;`<br />
+`color: #EE8C4E; (Jaffa)`<br /><br />
+**label**<br />
+`font-family: Karla-Regular;`<br />
+`font-size: 15px;`<br />
+`color: #21312A; (Outer Space)`<br />
+`letter-spacing: 0.5px;`<br />
+`line-height: 20px;`<br /><br />
