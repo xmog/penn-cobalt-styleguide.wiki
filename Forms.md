@@ -408,7 +408,7 @@
 `letter-spacing: 0.5px;`<br />
 `line-height: 20px;`<br /><br />
 **dropdown text matching**<br />
-`font-family: Karla-Bold;`<br />
+`font-family: Karla-Bold;`<br /><br />
 
 ## Radio Group
 
